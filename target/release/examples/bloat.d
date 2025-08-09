@@ -1,0 +1,1 @@
+/home/bpdrogon88/rust-efficiency-lab/zero_copy_logs/target/release/examples/bloat: /home/bpdrogon88/rust-efficiency-lab/zero_copy_logs/examples/bloat.rs /home/bpdrogon88/rust-efficiency-lab/zero_copy_logs/src/lib.rs
